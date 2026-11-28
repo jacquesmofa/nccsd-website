@@ -1,0 +1,90 @@
+{
+  "hero": {
+    "kicker": "Kick Out Hunger",
+    "title": "Nobody plays hungry.",
+    "text": "Our food programme gets cooked meals and groceries to vulnerable and low-income neighbours quickly, flexibly and with dignity.",
+    "image": "https://images.pexels.com/photos/6646899/pexels-photo-6646899.jpeg",
+    "imageAlt": "Two smiling volunteers holding food aid boxes in front of a van"
+  },
+  "offer": {
+    "heading": "What families receive",
+    "items": [
+      {
+        "icon": "ri-restaurant-2-line",
+        "title": "Cooked food",
+        "text": "Ready-to-eat meals for days when cooking isn't possible."
+      },
+      {
+        "icon": "ri-shopping-basket-2-line",
+        "title": "Groceries",
+        "text": "Fresh produce, meat and staples, including rescued food that would otherwise go to waste."
+      },
+      {
+        "icon": "ri-cake-3-line",
+        "title": "Baked goods",
+        "text": "Bread and other baked goods when we have them."
+      },
+      {
+        "icon": "ri-home-heart-line",
+        "title": "Household supplies",
+        "text": "Everyday essentials that stretch a family's budget further."
+      }
+    ]
+  },
+  "how": {
+    "heading": "How it works",
+    "steps": [
+      {
+        "title": "Reach out",
+        "text": "Call or email us to ask about the next distribution and how to register."
+      },
+      {
+        "title": "Choose",
+        "text": "Pick up a pre-packed box, or choose what you need at a market-style table."
+      },
+      {
+        "title": "Come back",
+        "text": "Ask us about the next distribution date when you pick up."
+      }
+    ]
+  },
+  "why": {
+    "heading": "Why a different model?",
+    "text": "Kick Out Hunger was built to improve food access faster and more flexibly than traditional food banks, so families get what they need when they need it. More than 50 clients have been served so far."
+  },
+  "help": {
+    "heading": "Help us stock the table",
+    "items": [
+      {
+        "title": "Donate food",
+        "text": "Non-perishables, fresh produce and household supplies. Contact us to arrange a drop-off."
+      },
+      {
+        "title": "Volunteer",
+        "text": "Sort, pack and serve on distribution days."
+      },
+      {
+        "title": "Give",
+        "text": "Funds let us buy what's missing, especially fresh food and protein."
+      }
+    ],
+    "cta": {
+      "label": "Get involved",
+      "to": "/get-involved"
+    }
+  },
+  "gallery": [
+    {
+      "src": "https://images.pexels.com/photos/6646952/pexels-photo-6646952.jpeg",
+      "alt": "Volunteers packing food and aid boxes at a table"
+    },
+    {
+      "src": "https://images.pexels.com/photos/6646953/pexels-photo-6646953.jpeg",
+      "alt": "A volunteer standing by a van marked food supplies"
+    },
+    {
+      "src": "https://images.pexels.com/photos/6646882/pexels-photo-6646882.jpeg",
+      "alt": "A food aid box being passed between hands"
+    }
+  ]
+}

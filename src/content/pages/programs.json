@@ -1,0 +1,95 @@
+{
+  "hero": {
+    "kicker": "Programs",
+    "title": "Training sessions for life.",
+    "text": "Each programme mixes the discipline of sport with the support families actually need.",
+    "image": "https://images.pexels.com/photos/26283685/pexels-photo-26283685.jpeg",
+    "imageAlt": "Children in football kits running for the ball on a grass pitch"
+  },
+  "items": [
+    {
+      "number": "01",
+      "slug": "parents-team-mentorship",
+      "title": "Parents and Team Mentorship",
+      "tag": "Families",
+      "summary": "Support for parents in low-income families and visible-minority parents, delivered by experienced facilitators and mentors.",
+      "details": [
+        "An interactive parent engagement session led by an experienced facilitator",
+        "Parent orientation and a take-away booklet",
+        "Mentorship training and ongoing communication between parents and mentors",
+        "Family events twice a year, with refreshments"
+      ],
+      "outcome": "Facilitators work through psychological, behavioural and emotional obstacles and refer parents to other services where needed. Parents told us their parenting knowledge and skills grew, and that they felt they belonged.",
+      "image": "https://images.pexels.com/photos/5240437/pexels-photo-5240437.jpeg",
+      "imageAlt": "A father playing football with his young child in a park"
+    },
+    {
+      "number": "02",
+      "slug": "fundamental-skills-to-soccer",
+      "title": "Fundamental Skills to Soccer",
+      "tag": "Ages 4–11",
+      "summary": "A youth soccer programme that makes the game accessible, fun and safe. Summer 2019 welcomed 30 youths aged 4 to 11.",
+      "details": [
+        "Passing, shooting, shielding, dribbling, trapping, tackling and goalkeeping",
+        "Positions matched to each child's interest",
+        "Fully volunteer-run",
+        "Water, snacks, light refreshments and first aid at every session"
+      ],
+      "outcome": "Players built collaboration, time management, teamwork and interpersonal skills, along with their first touch.",
+      "image": "https://images.pexels.com/photos/11326786/pexels-photo-11326786.jpeg",
+      "imageAlt": "Young children in football kits on a dirt pitch, one with his foot on the ball"
+    },
+    {
+      "number": "03",
+      "slug": "youth-skills-development-workshop",
+      "title": "Youth Skills Development Workshop",
+      "tag": "Youth",
+      "summary": "A hands-on day for 25 Nigerian Canadian youth and 10 newcomer youth: careers, STEM, networking and soft skills.",
+      "details": [
+        "Career path selection, skills anticipation and matching",
+        "A mini STEM workshop and an introduction to web design",
+        "Networking with professionals",
+        "Soft skills: time management, teamwork, collaboration and transparency"
+      ],
+      "outcome": "A keynote speaker talked about careers with social impact, getting into the labour market and how to anticipate and build the skills each sector needs.",
+      "image": "https://images.pexels.com/photos/11025059/pexels-photo-11025059.jpeg",
+      "imageAlt": "Two students in school uniforms working together on a laptop"
+    },
+    {
+      "number": "04",
+      "slug": "kick-out-hunger",
+      "title": "Kick Out Hunger",
+      "tag": "Food security",
+      "summary": "Cooked food and groceries for vulnerable and low-income community members. More than 50 clients served.",
+      "details": [
+        "Rescued food, meat, fresh produce, household supplies and baked goods",
+        "Pre-packed boxes, or a farmers-market layout where people choose",
+        "Faster and more flexible than waiting for a food bank appointment"
+      ],
+      "outcome": "Families get food quickly, choose what suits their table, and leave with their dignity intact.",
+      "image": "https://images.pexels.com/photos/6646882/pexels-photo-6646882.jpeg",
+      "imageAlt": "Hands passing a cardboard box labelled food aid",
+      "link": "/kick-out-hunger"
+    },
+    {
+      "number": "05",
+      "slug": "community-champions",
+      "title": "Community Champions",
+      "tag": "Education",
+      "summary": "Youth empowerment and family support for Nigerian Canadian and other immigrant communities, focused on getting to post-secondary and thriving there.",
+      "details": [
+        "Pathways to college and university",
+        "Leadership development",
+        "Academic success support",
+        "Mentors from diverse backgrounds, with community partners, academic institutions and school boards"
+      ],
+      "outcome": "The goal is simple: break the cycle of poverty through education.",
+      "image": "https://images.pexels.com/photos/34787376/pexels-photo-34787376.jpeg",
+      "imageAlt": "A young graduate in cap and gown smiling at a ceremony"
+    }
+  ],
+  "camps": {
+    "heading": "Summer sports camps",
+    "text": "Summer camps for youth are part of our charter. Dates, ages and registration are announced here and on our social media when each season opens."
+  }
+}

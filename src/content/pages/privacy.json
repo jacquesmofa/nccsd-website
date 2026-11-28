@@ -1,0 +1,25 @@
+{
+  "hero": {
+    "title": "Privacy policy"
+  },
+  "updated": "2026-11-28",
+  "sections": [
+    {
+      "heading": "What we collect",
+      "text": "When you send a form on this website we receive the details you type in (for example your name, email, phone number and message). We use them only to reply to you and to organise the programme or help you asked about."
+    },
+    {
+      "heading": "What we do not do",
+      "text": "We do not sell, rent or share your details with advertisers. We do not use tracking cookies or advertising trackers on this website."
+    },
+    {
+      "heading": "How long we keep it",
+      "text": "We keep messages only as long as we need them to help you, then delete them."
+    },
+    {
+      "heading": "Your choices",
+      "text": "You can ask us at any time to see, correct or delete the information you sent us. Contact us using the details on our Contact page."
+    }
+  ],
+  "updatedLabel": "Last updated:"
+}

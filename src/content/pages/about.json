@@ -1,0 +1,43 @@
+{
+  "hero": {
+    "kicker": "About us",
+    "title": "A community club for the whole family.",
+    "text": "Nigerian Canadian Community & Sports Development (NCCSD) is a not-for-profit organisation in North York that promotes sport and community engagement at every level among Nigerian Canadians and the newcomer families around them.",
+    "image": "https://images.pexels.com/photos/29622493/pexels-photo-29622493.jpeg",
+    "imageAlt": "Young African footballers in yellow and black kits holding a ball in a stadium"
+  },
+  "who": {
+    "heading": "Who we are",
+    "paragraphs": [
+      "We believe a team is one of the best places to grow up. On the pitch, young people learn to communicate, to lead, to lose and come back. Around the pitch, parents meet, mentors step in and families find their footing in a new home.",
+      "That is why our work reaches past the game: mentorship for parents, skills workshops for youth, a pathway to post-secondary education, and food support for families who need it."
+    ]
+  },
+  "aims": {
+    "heading": "Aims and objectives",
+    "items": [
+      "Establish and run a community centre for workshops, awareness programmes and recreation.",
+      "Use sports development to build youth leadership, people skills and teamwork.",
+      "Bring people together through community outreach.",
+      "Organise summer sports camps for youth.",
+      "Provide literacy programmes and classes, such as computer training, and support qualified recipients with funds.",
+      "Carry out activities that support these charitable purposes."
+    ]
+  },
+  "leadership": {
+    "heading": "Leadership",
+    "people": [
+      {
+        "name": "Julius Fagbemi",
+        "role": "Executive Director",
+        "bio": "Leads NCCSD's programmes and partnerships, together with the Board of Directors and a team of volunteers.",
+        "photo": ""
+      }
+    ],
+    "board": "NCCSD is governed by a volunteer Board of Directors."
+  },
+  "growth": {
+    "heading": "Growing every season",
+    "text": "Looking back on 2019, our Board celebrated growth in the quality of our programmes, the number of people we reach, our equipment (furniture and computers for learning) and our brand, and thanked every participant, volunteer and our Executive Director for the work behind it."
+  }
+}

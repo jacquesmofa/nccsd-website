@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "label": "About",
+      "to": "/about"
+    },
+    {
+      "label": "Programs",
+      "to": "/programs"
+    },
+    {
+      "label": "Kick Out Hunger",
+      "to": "/kick-out-hunger"
+    },
+    {
+      "label": "Gallery",
+      "to": "/gallery"
+    },
+    {
+      "label": "Contact",
+      "to": "/contact"
+    }
+  ],
+  "cta": {
+    "label": "Get involved",
+    "to": "/get-involved"
+  }
+}

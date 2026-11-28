@@ -1,0 +1,45 @@
+{
+  "name": "Nigerian Canadian Community & Sports Development",
+  "short": "NCCSD",
+  "tagline": "Sport and community for Nigerian Canadians and newcomer families",
+  "contact": {
+    "email": "nccsd2016@gmail.com",
+    "phone": "647-402-8625",
+    "address": "117-2464 Weston Rd, North York, ON M9N 0A2",
+    "mapUrl": "",
+    "hours": ""
+  },
+  "socials": [
+    {
+      "label": "Facebook",
+      "url": "",
+      "icon": "ri-facebook-fill"
+    },
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "ri-instagram-line"
+    },
+    {
+      "label": "X",
+      "url": "",
+      "icon": "ri-twitter-x-line"
+    },
+    {
+      "label": "YouTube",
+      "url": "",
+      "icon": "ri-youtube-fill"
+    }
+  ],
+  "forms": {
+    "web3formsKey": ""
+  },
+  "donate": {
+    "heading": "Support the next season",
+    "text": "Every donation goes straight into programmes: soccer gear and field time for kids, workshop space for youth, and groceries for families through Kick Out Hunger.",
+    "link": "",
+    "linkLabel": "Donate online",
+    "fallback": "To give by cheque, e-transfer or in kind, call or email us and we will tell you how."
+  },
+  "subline": "Community & Sports Development"
+}

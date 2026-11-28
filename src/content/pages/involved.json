@@ -1,0 +1,55 @@
+{
+  "hero": {
+    "kicker": "Get involved",
+    "title": "Join the team.",
+    "text": "There's a position for everyone: on the touchline, at the food table, in a workshop or behind the scenes.",
+    "image": "https://images.pexels.com/photos/35119582/pexels-photo-35119582.jpeg",
+    "imageAlt": "A youth football team lined up for a group photo on a field"
+  },
+  "roles": [
+    {
+      "icon": "ri-football-line",
+      "title": "Coach or assistant",
+      "text": "Help run soccer sessions for kids aged 4 to 11. Experience helps; enthusiasm is required."
+    },
+    {
+      "icon": "ri-user-heart-line",
+      "title": "Mentor",
+      "text": "Walk alongside a young person or a parent through school, careers or settling in."
+    },
+    {
+      "icon": "ri-hand-heart-line",
+      "title": "Kick Out Hunger volunteer",
+      "text": "Sort, pack and hand out food on distribution days."
+    },
+    {
+      "icon": "ri-presentation-line",
+      "title": "Workshop guest",
+      "text": "Share your career story, teach a skill, or run a STEM or web design session."
+    }
+  ],
+  "partners": {
+    "heading": "Partner with us",
+    "text": "Schools, school boards, academic institutions, businesses and community organisations: we would love to build programmes together. Tell us what you have in mind."
+  },
+  "form": {
+    "heading": "Sign up to help",
+    "text": "Tell us a little about yourself and we will get back to you.",
+    "interests": [
+      "Coaching",
+      "Mentoring",
+      "Kick Out Hunger",
+      "Workshops",
+      "Partnership",
+      "Donating"
+    ],
+    "name": "Your name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "interest": "I'd like to help with",
+    "message": "Anything we should know?",
+    "send": "Send",
+    "sent": "Thank you for stepping up. We will be in touch soon.",
+    "sending": "Sending…"
+  }
+}

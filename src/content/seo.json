@@ -1,0 +1,61 @@
+{
+  "site": {
+    "name": "Nigerian Canadian Community & Sports Development",
+    "short": "NCCSD",
+    "url": "https://nigeriancanadiancommunitysportdevelopment.com",
+    "description": "NCCSD uses sport, mentorship, youth workshops and food support to help Nigerian Canadian and newcomer families in North York play, grow and belong.",
+    "image": "https://images.pexels.com/photos/9263773/pexels-photo-9263773.jpeg",
+    "imageAlt": "Young players dribbling a ball on a pitch",
+    "locale": "en_CA"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "NCCSD | Community & Sports Development, North York",
+      "description": "NCCSD uses sport, mentorship, youth workshops and food support to help Nigerian Canadian and newcomer families in North York play, grow and belong."
+    },
+    {
+      "path": "/about",
+      "title": "About NCCSD | Community Through Sport",
+      "description": "Who we are: a North York not-for-profit promoting sport and community engagement among Nigerian Canadians, led by Executive Director Julius Fagbemi.",
+      "image": "https://images.pexels.com/photos/29622493/pexels-photo-29622493.jpeg",
+      "imageAlt": "Young footballers holding a ball"
+    },
+    {
+      "path": "/programs",
+      "title": "Programs | Soccer, Mentorship, Youth Skills | NCCSD",
+      "description": "Fundamental Skills to Soccer, Parents and Team Mentorship, Youth Skills Development, Kick Out Hunger and Community Champions: how NCCSD supports families.",
+      "image": "https://images.pexels.com/photos/26283685/pexels-photo-26283685.jpeg",
+      "imageAlt": "Children playing football"
+    },
+    {
+      "path": "/kick-out-hunger",
+      "title": "Kick Out Hunger | Food Support in North York | NCCSD",
+      "description": "Cooked meals and groceries for vulnerable and low-income neighbours, in pre-packed boxes or market-style. How to get food support and how to help.",
+      "image": "https://images.pexels.com/photos/6646899/pexels-photo-6646899.jpeg",
+      "imageAlt": "Volunteers holding food aid boxes"
+    },
+    {
+      "path": "/get-involved",
+      "title": "Get Involved | Coach, Mentor, Volunteer | NCCSD",
+      "description": "Coach youth soccer, mentor a young person or parent, volunteer at Kick Out Hunger, give, or partner with NCCSD in North York.",
+      "image": "https://images.pexels.com/photos/35119582/pexels-photo-35119582.jpeg",
+      "imageAlt": "A youth football team"
+    },
+    {
+      "path": "/gallery",
+      "title": "Gallery | NCCSD",
+      "description": "Soccer sessions, youth workshops, family days and Kick Out Hunger food distributions with Nigerian Canadian Community & Sports Development."
+    },
+    {
+      "path": "/contact",
+      "title": "Contact NCCSD | 117-2464 Weston Rd, North York",
+      "description": "Reach Nigerian Canadian Community & Sports Development at 647-402-8625, nccsd2016@gmail.com or 117-2464 Weston Rd, North York, ON M9N 0A2."
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy | NCCSD",
+      "description": "How Nigerian Canadian Community & Sports Development handles the details you send through this website: what we collect, why, and your choices."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "note": "Photos shown are illustrative stock photos until our own programme photos are added.",
+  "albums": [
+    {
+      "slug": "on-the-pitch",
+      "title": "On the pitch",
+      "description": "Soccer sessions, drills and match days.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/9263773/pexels-photo-9263773.jpeg",
+          "alt": "Young players dribbling on an artificial pitch"
+        },
+        {
+          "src": "https://images.pexels.com/photos/37163764/pexels-photo-37163764.jpeg",
+          "alt": "Teenagers playing football in a school courtyard"
+        },
+        {
+          "src": "https://images.pexels.com/photos/31642262/pexels-photo-31642262.jpeg",
+          "alt": "Two young players in red kits on a grass field"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6742963/pexels-photo-6742963.jpeg",
+          "alt": "A youth football match played in the rain"
+        },
+        {
+          "src": "https://images.pexels.com/photos/36826363/pexels-photo-36826363.jpeg",
+          "alt": "Players running dribbling drills between cones"
+        },
+        {
+          "src": "https://images.pexels.com/photos/32370968/pexels-photo-32370968.jpeg",
+          "alt": "Children gathered around a football"
+        },
+        {
+          "src": "https://images.pexels.com/photos/31220279/pexels-photo-31220279.jpeg",
+          "alt": "Smiling girls posing with a football"
+        },
+        {
+          "src": "https://images.pexels.com/photos/26283685/pexels-photo-26283685.jpeg",
+          "alt": "Children in kits chasing the ball"
+        }
+      ]
+    },
+    {
+      "slug": "learning-and-family",
+      "title": "Learning and family",
+      "description": "Workshops, mentorship and family days.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/11025059/pexels-photo-11025059.jpeg",
+          "alt": "Students working on a laptop"
+        },
+        {
+          "src": "https://images.pexels.com/photos/5940710/pexels-photo-5940710.jpeg",
+          "alt": "A young man studying with a laptop"
+        },
+        {
+          "src": "https://images.pexels.com/photos/5240437/pexels-photo-5240437.jpeg",
+          "alt": "A father and child playing football in a park"
+        },
+        {
+          "src": "https://images.pexels.com/photos/34787376/pexels-photo-34787376.jpeg",
+          "alt": "A graduate in cap and gown"
+        }
+      ]
+    },
+    {
+      "slug": "kick-out-hunger",
+      "title": "Kick Out Hunger",
+      "description": "Food distribution days.",
+      "photos": [
+        {
+          "src": "https://images.pexels.com/photos/6646952/pexels-photo-6646952.jpeg",
+          "alt": "Volunteers packing food boxes"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6646899/pexels-photo-6646899.jpeg",
+          "alt": "Volunteers holding food aid boxes"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6646882/pexels-photo-6646882.jpeg",
+          "alt": "A food aid box passed between hands"
+        },
+        {
+          "src": "https://images.pexels.com/photos/6646953/pexels-photo-6646953.jpeg",
+          "alt": "A volunteer beside a food supplies van"
+        }
+      ]
+    }
+  ]
+}

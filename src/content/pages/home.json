@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "kicker": "North York, Ontario",
+    "title": "Play. Grow. Belong.",
+    "text": "Nigerian Canadian Community & Sports Development brings youth, parents and newcomers together through sport, learning and food: on the pitch, in the classroom and around the table.",
+    "image": "https://images.pexels.com/photos/9263773/pexels-photo-9263773.jpeg",
+    "imageAlt": "Young players in training bibs dribbling a ball on an artificial pitch",
+    "primary": {
+      "label": "Get involved",
+      "to": "/get-involved"
+    },
+    "secondary": {
+      "label": "Need food support?",
+      "to": "/kick-out-hunger"
+    }
+  },
+  "ticker": [
+    "Youth soccer",
+    "Parent mentorship",
+    "Youth skills workshops",
+    "Kick Out Hunger",
+    "Community champions",
+    "Summer sports camps"
+  ],
+  "scoreboard": {
+    "heading": "From our seasons so far",
+    "note": "Figures from our programme reports.",
+    "items": [
+      {
+        "value": "30",
+        "label": "youths aged 4–11 in Fundamental Skills to Soccer, summer 2019"
+      },
+      {
+        "value": "35",
+        "label": "young people at the Youth Skills Development Workshop (25 Nigerian Canadian, 10 newcomer youth)"
+      },
+      {
+        "value": "50+",
+        "label": "community members reached by Kick Out Hunger food distributions"
+      }
+    ]
+  },
+  "gameplan": {
+    "kicker": "The game plan",
+    "heading": "Sport is how we start. Community is what we build.",
+    "text": "We use sport development to grow leadership, people skills and teamwork, and we wrap it in what families need: mentorship, learning and food.",
+    "points": [
+      {
+        "title": "Sport with purpose",
+        "text": "Soccer and summer sports camps that teach teamwork, discipline and leadership."
+      },
+      {
+        "title": "Parents in the squad",
+        "text": "Mentorship and engagement for parents, so families grow together."
+      },
+      {
+        "title": "Skills for what's next",
+        "text": "Workshops on careers, STEM, web design and soft skills, plus literacy and computer classes."
+      },
+      {
+        "title": "Nobody plays hungry",
+        "text": "Kick Out Hunger gets groceries and cooked food to neighbours who need it."
+      }
+    ]
+  },
+  "programs": {
+    "kicker": "Programs",
+    "heading": "Five ways we show up",
+    "link": "See every program"
+  },
+  "food": {
+    "kicker": "Kick Out Hunger",
+    "heading": "Food, faster and with dignity.",
+    "text": "Cooked meals and groceries for vulnerable and low-income neighbours: rescued food, meat, fresh produce, baked goods and household supplies, packed in boxes or laid out market-style so families choose what they need.",
+    "image": "https://images.pexels.com/photos/6646952/pexels-photo-6646952.jpeg",
+    "imageAlt": "Volunteers packing donated food into boxes",
+    "cta": {
+      "label": "Get food or help out",
+      "to": "/kick-out-hunger"
+    },
+    "badge": "50+ served"
+  },
+  "gallery": {
+    "kicker": "On the pitch",
+    "heading": "Moments from the season",
+    "link": "Open the gallery"
+  },
+  "join": {
+    "heading": "Your community needs you on the team.",
+    "text": "Coach, mentor, sort groceries, give, or bring your organisation in as a partner.",
+    "primary": {
+      "label": "Get involved",
+      "to": "/get-involved"
+    },
+    "secondary": {
+      "label": "Contact us",
+      "to": "/contact"
+    }
+  }
+}
