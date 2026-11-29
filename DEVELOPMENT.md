@@ -29,6 +29,6 @@ North York not-for-profit (Executive Director Julius Fagbemi) using sport, mento
 - Sveltia "Sign In with GitHub": `public/api/*.php`; the deploy writes `out/api/oauth-config.php` from Actions secrets `CMS_GITHUB_CLIENT_ID` / `CMS_GITHUB_CLIENT_SECRET`. Without them use "Sign In Using Access Token".
 
 ## Deploy
-- `.github/workflows/deploy.yml`: push to `main` → build → FTPS upload of `out/` → live check. Secrets `FTP_SERVER` (= gator3095.hostgator.com), `FTP_USERNAME`, `FTP_PASSWORD`. Repo variable `DEPLOY_TARGET`: `preview` (→ /preview/, noindex) or `production` (→ root). Default here: **preview**.
+- `.github/workflows/deploy.yml`: push to `main` → build → FTPS upload of `out/` → live check. Secrets `FTP_SERVER` (= gator3095.hostgator.com), `FTP_USERNAME`, `FTP_PASSWORD`. Repo variable `DEPLOY_TARGET`: `preview` (→ /preview/, noindex) or `production` (→ root). Default here: **production** (live since 29 Nov 2026; the old WordPress files are still in the site folder, untouched, and `/preview/` is a leftover copy).
 - `public/.htaccess`: one canonical host (https://nigeriancanadiancommunitysportdevelopment.com), clean addresses, per-page share files, SPA fallback, caching.
 - The workspace can't load Pexels/Cloudinary: check photos on the live site in the browser.

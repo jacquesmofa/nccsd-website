@@ -23,7 +23,23 @@ Each step is done once. Nothing here needs a password in chat: you type password
 
 The site publishes to: **https://nigeriancanadiancommunitysportdevelopment.com/preview/ (hidden from Google) until you approve it**.
 
-### Going live (replacing the WordPress site), only when you approve the preview
+### Going live (done 29 Nov 2026)
+The workflow now publishes to the main address by default. The WordPress files were left in the folder; only its `.htaccess` was replaced. To bring WordPress back temporarily, replace `.htaccess` with WordPress's standard one:
+
+```
+# BEGIN WordPress
+RewriteEngine On
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+# END WordPress
+```
+
+and delete `index.html`.
+
+### (Original going-live steps, kept for reference)
 1. **Back up WordPress first**: cPanel → **File Manager** → open `nigeriancanadiancommunitysportdevelopment.com` → select all → **Compress** → Zip → name it `wordpress-backup-2026.zip` → download it to your computer. (Also cPanel → **Backup** → download a MySQL database backup.)
 2. In the same folder, create a folder `old-wordpress` and **move** every WordPress file into it (keep `preview`, `.well-known` and `cgi-bin` where they are).
 3. GitHub → the repo → **Settings** → **Secrets and variables** → **Actions** → **Variables** tab → **New repository variable**: Name `DEPLOY_TARGET`, Value `production` → **Add variable**.

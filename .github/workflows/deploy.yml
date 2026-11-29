@@ -3,8 +3,8 @@ name: 🚀 Build and Deploy — Nigerian Canadian Community & Sports Development
 # How it works (plain words):
 # - Every change pushed to main is built. If the build fails, nothing is uploaded.
 # - Where it goes depends on the repo variable DEPLOY_TARGET:
-#     preview    (default) -> https://nigeriancanadiancommunitysportdevelopment.com/preview/   (hidden from Google)
-#     production           -> https://nigeriancanadiancommunitysportdevelopment.com/           (the live site)
+#     preview              -> https://nigeriancanadiancommunitysportdevelopment.com/preview/   (hidden from Google)
+#     production (default) -> https://nigeriancanadiancommunitysportdevelopment.com/           (the live site)
 # - "Run workflow" (Actions tab) lets you pick preview or production by hand.
 # - After uploading, the workflow opens the site and checks the new version is really there.
 # - Pull requests are only built (a safety check), never uploaded.
@@ -40,7 +40,7 @@ jobs:
         id: target
         env:
           INPUT: ${{ github.event.inputs.target }}
-          CHOICE: ${{ vars.DEPLOY_TARGET || secrets.DEPLOY_TARGET || 'preview' }} # works as a Variable or a Secret
+          CHOICE: ${{ vars.DEPLOY_TARGET || secrets.DEPLOY_TARGET || 'production' }} # works as a Variable or a Secret
         run: |
           T="$INPUT"
           if [ -z "$T" ] || [ "$T" = "default" ]; then T="$CHOICE"; fi

@@ -12,7 +12,7 @@ Everything on the site that still needs the client's real information. Nothing b
 - **Summer camps**: Charter mentions summer sports camps; no dates. Page says dates are announced when each season opens.
 - **Founding year / registration**: Not published; nothing claimed.
 - **Forms**: No Web3Forms key yet: forms open the visitor's email app addressed to nccsd2016@gmail.com. Create a free key at web3forms.com with that email and paste it in the editor (Organisation → Forms).
-- **Old WordPress site**: Still live at the main address. The new site publishes to /preview/ until you switch DEPLOY_TARGET to production (see docs/DEPLOY.md).
+- **Old WordPress site**: Replaced at the main address on 29 Nov 2026. Its files (and the wp-content photos) are still in the site folder; delete them in File Manager once nobody needs them. The `/preview/` folder is a leftover copy and can be deleted too.
 
 ## Stock photos used (Pexels, free licence)
 Search the content files for `images.pexels.com` to find each one. Replace them in the editor (Pages CMS or /admin): pick the photo field, upload the real photo, save.
