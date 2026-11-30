@@ -1,5 +1,5 @@
 {
-  "note": "Photos shown are illustrative stock photos until our own programme photos are added.",
+  "note": "Kick Out Hunger photos and videos are our own. The other albums use illustrative stock photos until ours are added.",
   "albums": [
     {
       "slug": "on-the-pitch",
@@ -66,23 +66,77 @@
     {
       "slug": "kick-out-hunger",
       "title": "Kick Out Hunger",
-      "description": "Food distribution days.",
+      "description": "Distribution days: the line in the snow, the grocery tables and the food that comes in.",
       "photos": [
         {
-          "src": "https://images.pexels.com/photos/6646952/pexels-photo-6646952.jpeg",
-          "alt": "Volunteers packing food boxes"
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428665/WhatsApp_Image_2026-11-08_at_18.29.00_3_eombo2.jpg",
+          "alt": "Families moving between the grocery tables with shopping carts on distribution day"
         },
         {
-          "src": "https://images.pexels.com/photos/6646899/pexels-photo-6646899.jpeg",
-          "alt": "Volunteers holding food aid boxes"
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428670/WhatsApp_Image_2026-11-08_at_18.29.01_mpkssz.jpg",
+          "alt": "Volunteers and families filling carts at the grocery tables in the distribution hall"
         },
         {
-          "src": "https://images.pexels.com/photos/6646882/pexels-photo-6646882.jpeg",
-          "alt": "A food aid box passed between hands"
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428664/WhatsApp_Image_2026-11-08_at_18.29.00_4_friiqj.jpg",
+          "alt": "Families and volunteers at the grocery tables, shopping carts filling up"
         },
         {
-          "src": "https://images.pexels.com/photos/6646953/pexels-photo-6646953.jpeg",
-          "alt": "A volunteer beside a food supplies van"
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428665/WhatsApp_Image_2026-11-08_at_18.29.01_3_xmm7kc.jpg",
+          "alt": "Crates of packaged salad greens beside a bin of fresh produce"
+        },
+        {
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428666/WhatsApp_Image_2026-11-08_at_18.29.01_1_rjlkwb.jpg",
+          "alt": "A bin of cauliflower, celery and other fresh vegetables"
+        },
+        {
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428669/WhatsApp_Image_2026-11-08_at_18.29.01_7_fq42td.jpg",
+          "alt": "A bulk bin of red onions"
+        },
+        {
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428670/WhatsApp_Image_2026-11-08_at_18.29.02_ijmwgx.jpg",
+          "alt": "A bulk bin of fresh beets ready for families"
+        },
+        {
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428664/WhatsApp_Image_2026-11-08_at_18.29.01_2_pc54b7.jpg",
+          "alt": "Boxes of baked goods and crates of snack packs"
+        },
+        {
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428665/WhatsApp_Image_2026-11-08_at_18.29.00_h7oank.jpg",
+          "alt": "Cases of tomato passata stacked against the wall"
+        },
+        {
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428665/WhatsApp_Image_2026-11-08_at_18.29.01_5_bcf1xi.jpg",
+          "alt": "A bin of fresh zucchini"
+        },
+        {
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428658/WhatsApp_Image_2026-11-08_at_18.29.00_2_jotbsf.jpg",
+          "alt": "Wrapped pallets of donated food waiting in the hall"
+        },
+        {
+          "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428657/WhatsApp_Image_2026-11-08_at_18.29.00_1_ufmjl1.jpg",
+          "alt": "Pallets of food cases waiting to be unpacked"
+        }
+      ],
+      "videos": [
+        {
+          "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428773/WhatsApp_Video_2026-11-08_at_18.15.22_j6n1bh.mp4",
+          "title": "Lining up in the snow",
+          "cover": 25
+        },
+        {
+          "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428945/WhatsApp_Video_2026-11-08_at_18.15.02_kagnbg.mp4",
+          "title": "Doors open",
+          "cover": 25
+        },
+        {
+          "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428814/WhatsApp_Video_2026-11-08_at_18.15.21_1_q2yis2.mp4",
+          "title": "At the tables",
+          "cover": 25
+        },
+        {
+          "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428760/WhatsApp_Video_2026-11-08_at_18.15.21_wqhosn.mp4",
+          "title": "Carts and crates",
+          "cover": 25
         }
       ]
     }

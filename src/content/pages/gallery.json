@@ -6,5 +6,7 @@
   },
   "photosLabel": "photos",
   "back": "All albums",
-  "open": "Open album"
+  "open": "Open album",
+  "playLabel": "Play video",
+  "videosLabel": "videos"
 }

@@ -24,7 +24,7 @@ collections:
           - name: "note"
             label: "Small note"
             required: false
-            widget: "string"
+            widget: "text"
           - name: "albums"
             label: "Albums"
             required: false
@@ -58,6 +58,26 @@ collections:
                     label: "Photo description"
                     required: false
                     widget: "string"
+              - name: "videos"
+                label: "Videos"
+                required: false
+                hint: "Short clips uploaded to Cloudinary. They load only when a visitor presses play."
+                widget: "list"
+                summary: "{{fields.title}}"
+                fields:
+                  - name: "video"
+                    label: "Video address (Cloudinary .mp4)"
+                    required: false
+                    hint: "Paste the full https://res.cloudinary.com/.../video/upload/... .mp4 address."
+                    widget: "string"
+                  - name: "title"
+                    label: "Title"
+                    required: false
+                    widget: "string"
+                  - name: "cover"
+                    label: "Cover picture taken at (seconds into the clip)"
+                    required: false
+                    widget: "number"
       - name: "food"
         label: "Kick Out Hunger page"
         file: "src/content/pages/food.json"
@@ -140,6 +160,47 @@ collections:
                     label: "Text"
                     required: false
                     widget: "text"
+          - name: "reel"
+            label: "Video section"
+            required: false
+            widget: "object"
+            fields:
+              - name: "kicker"
+                label: "Small label above the heading"
+                required: false
+                widget: "string"
+              - name: "heading"
+                label: "Heading"
+                required: false
+                widget: "string"
+              - name: "text"
+                label: "Text"
+                required: false
+                widget: "text"
+              - name: "playLabel"
+                label: "Play button text (read aloud)"
+                required: false
+                widget: "string"
+              - name: "videos"
+                label: "Videos"
+                required: false
+                hint: "Short clips uploaded to Cloudinary. They load only when a visitor presses play."
+                widget: "list"
+                summary: "{{fields.title}}"
+                fields:
+                  - name: "video"
+                    label: "Video address (Cloudinary .mp4)"
+                    required: false
+                    hint: "Paste the full https://res.cloudinary.com/.../video/upload/... .mp4 address."
+                    widget: "string"
+                  - name: "title"
+                    label: "Title"
+                    required: false
+                    widget: "string"
+                  - name: "cover"
+                    label: "Cover picture taken at (seconds into the clip)"
+                    required: false
+                    widget: "number"
           - name: "why"
             label: "Why"
             required: false
@@ -153,6 +214,19 @@ collections:
                 label: "Text"
                 required: false
                 widget: "text"
+              - name: "link"
+                label: "Link"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "label"
+                    label: "Label"
+                    required: false
+                    widget: "string"
+                  - name: "to"
+                    label: "To"
+                    required: false
+                    widget: "string"
           - name: "help"
             label: "Help"
             required: false
@@ -1140,6 +1214,14 @@ collections:
             widget: "string"
           - name: "open"
             label: "Open"
+            required: false
+            widget: "string"
+          - name: "playLabel"
+            label: "Play button text (read aloud)"
+            required: false
+            widget: "string"
+          - name: "videosLabel"
+            label: "Word after the number of videos"
             required: false
             widget: "string"
       - name: "privacy"

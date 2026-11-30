@@ -26,3 +26,17 @@ export function srcSet(url: string | undefined, widths = [480, 800, 1200, 1600],
   if (!url || (!/res\.cloudinary\.com|images\.pexels\.com/.test(url))) return '';
   return widths.map((w) => `${photo(url, w, ratio ? Math.round(w * ratio) : undefined)} ${w}w`).join(', ');
 }
+
+/** Cloudinary video: smaller file for the screen (automatic quality + codec). Other addresses pass through. */
+export function video(url: string | undefined, width = 960): string {
+  if (!url) return '';
+  if (/res\.cloudinary\.com/.test(url)) return url.replace('/video/upload/', `/video/upload/c_limit,w_${width},q_auto,vc_auto/`);
+  return url;
+}
+
+/** Cover picture for a Cloudinary video, taken `second` seconds into the clip. */
+export function videoCover(url: string | undefined, second = 2, width = 800, height?: number): string {
+  if (!url || !/res\.cloudinary\.com/.test(url)) return '';
+  const crop = height ? `c_fill,g_auto,w_${width},h_${height}` : `c_limit,w_${width}`;
+  return url.replace('/video/upload/', `/video/upload/so_${second},${crop},q_auto,f_auto/`).replace(/\.(mp4|mov|webm)$/i, '.jpg');
+}

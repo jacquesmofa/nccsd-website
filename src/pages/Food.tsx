@@ -3,6 +3,7 @@ import food from '../content/pages/food.json';
 import PageHero from '../components/PageHero';
 import Kicker from '../components/Kicker';
 import Img from '../components/Img';
+import VideoReel from '../components/VideoReel';
 import { contact, mailHref, telHref } from '../lib/contact';
 
 export default function Food() {
@@ -46,11 +47,32 @@ export default function Food() {
           </ol>
         </div>
       </section>
+      {f.reel?.videos?.length > 0 && (
+        <section className="bg-ink py-24 text-white">
+          <div className="wrap">
+            <div className="grid gap-6 lg:grid-cols-12 lg:items-end" data-reveal>
+              <div className="lg:col-span-7">
+                <Kicker light>{f.reel.kicker}</Kicker>
+                <h2 className="mt-5 text-[clamp(2.8rem,6vw,5rem)] text-white">{f.reel.heading}</h2>
+              </div>
+              <p className="text-lg text-white/75 lg:col-span-5">{f.reel.text}</p>
+            </div>
+            <div className="mt-12">
+              <VideoReel videos={f.reel.videos} playLabel={f.reel.playLabel} light />
+            </div>
+          </div>
+        </section>
+      )}
       <section className="bg-chalk py-24">
         <div className="wrap grid gap-12 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5" data-reveal>
             <h2 className="text-[clamp(2.6rem,5vw,4.2rem)]">{f.why.heading}</h2>
             <p className="mt-5 text-lg text-smoke">{f.why.text}</p>
+            {f.why.link && (
+              <Link to={f.why.link.to} className="u-line mt-6 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.14em]">
+                {f.why.link.label} <i className="ri-arrow-right-line" aria-hidden="true" />
+              </Link>
+            )}
           </div>
           <div className="grid grid-cols-3 gap-2 lg:col-span-7" data-reveal data-reveal-delay="1">
             {f.gallery.map((g, i) => (

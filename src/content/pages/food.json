@@ -3,8 +3,8 @@
     "kicker": "Kick Out Hunger",
     "title": "Nobody plays hungry.",
     "text": "Our food programme gets cooked meals and groceries to vulnerable and low-income neighbours quickly, flexibly and with dignity.",
-    "image": "https://images.pexels.com/photos/6646899/pexels-photo-6646899.jpeg",
-    "imageAlt": "Two smiling volunteers holding food aid boxes in front of a van"
+    "image": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428665/WhatsApp_Image_2026-11-08_at_18.29.00_3_eombo2.jpg",
+    "imageAlt": "Families moving between the grocery tables with shopping carts on distribution day"
   },
   "offer": {
     "heading": "What families receive",
@@ -48,9 +48,41 @@
       }
     ]
   },
+  "reel": {
+    "kicker": "Distribution day",
+    "heading": "Inside the hall",
+    "text": "Families wait out the snow, the doors open and carts fill up at the tables. Clips from a Kick Out Hunger distribution day.",
+    "playLabel": "Play video",
+    "videos": [
+      {
+        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428773/WhatsApp_Video_2026-11-08_at_18.15.22_j6n1bh.mp4",
+        "title": "Lining up in the snow",
+        "cover": 25
+      },
+      {
+        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428945/WhatsApp_Video_2026-11-08_at_18.15.02_kagnbg.mp4",
+        "title": "Doors open",
+        "cover": 25
+      },
+      {
+        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428814/WhatsApp_Video_2026-11-08_at_18.15.21_1_q2yis2.mp4",
+        "title": "At the tables",
+        "cover": 25
+      },
+      {
+        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428760/WhatsApp_Video_2026-11-08_at_18.15.21_wqhosn.mp4",
+        "title": "Carts and crates",
+        "cover": 25
+      }
+    ]
+  },
   "why": {
     "heading": "Why a different model?",
-    "text": "Kick Out Hunger was built to improve food access faster and more flexibly than traditional food banks, so families get what they need when they need it. More than 50 clients have been served so far."
+    "text": "Kick Out Hunger was built to improve food access faster and more flexibly than traditional food banks, so families get what they need when they need it. More than 50 clients have been served so far.",
+    "link": {
+      "label": "See every photo and video",
+      "to": "/gallery/kick-out-hunger"
+    }
   },
   "help": {
     "heading": "Help us stock the table",
@@ -75,16 +107,16 @@
   },
   "gallery": [
     {
-      "src": "https://images.pexels.com/photos/6646952/pexels-photo-6646952.jpeg",
-      "alt": "Volunteers packing food and aid boxes at a table"
+      "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428665/WhatsApp_Image_2026-11-08_at_18.29.01_3_xmm7kc.jpg",
+      "alt": "Crates of packaged salad greens beside a bin of fresh produce"
     },
     {
-      "src": "https://images.pexels.com/photos/6646953/pexels-photo-6646953.jpeg",
-      "alt": "A volunteer standing by a van marked food supplies"
+      "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428664/WhatsApp_Image_2026-11-08_at_18.29.01_2_pc54b7.jpg",
+      "alt": "Boxes of baked goods and crates of snack packs"
     },
     {
-      "src": "https://images.pexels.com/photos/6646882/pexels-photo-6646882.jpeg",
-      "alt": "A food aid box being passed between hands"
+      "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428669/WhatsApp_Image_2026-11-08_at_18.29.01_7_fq42td.jpg",
+      "alt": "A bulk bin of red onions"
     }
   ]
 }
