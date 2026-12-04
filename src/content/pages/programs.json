@@ -2,29 +2,13 @@
   "hero": {
     "kicker": "Programs",
     "title": "Training sessions for life.",
-    "text": "Each programme mixes the discipline of sport with the support families actually need.",
-    "image": "https://images.pexels.com/photos/26283685/pexels-photo-26283685.jpeg",
-    "imageAlt": "Children in football kits running for the ball on a grass pitch"
+    "text": "Eleven programmes, one team: sport, mentorship, food, wellness and culture for every age.",
+    "image": "https://images.pexels.com/photos/6077801/pexels-photo-6077801.jpeg",
+    "imageAlt": "A coach gives a team talk to young players inside an indoor soccer dome"
   },
   "items": [
     {
       "number": "01",
-      "slug": "parents-team-mentorship",
-      "title": "Parents and Team Mentorship",
-      "tag": "Families",
-      "summary": "Support for parents in low-income families and visible-minority parents, delivered by experienced facilitators and mentors.",
-      "details": [
-        "An interactive parent engagement session led by an experienced facilitator",
-        "Parent orientation and a take-away booklet",
-        "Mentorship training and ongoing communication between parents and mentors",
-        "Family events twice a year, with refreshments"
-      ],
-      "outcome": "Facilitators work through psychological, behavioural and emotional obstacles and refer parents to other services where needed. Parents told us their parenting knowledge and skills grew, and that they felt they belonged.",
-      "image": "https://images.pexels.com/photos/5240437/pexels-photo-5240437.jpeg",
-      "imageAlt": "A father playing football with his young child in a park"
-    },
-    {
-      "number": "02",
       "slug": "fundamental-skills-to-soccer",
       "title": "Fundamental Skills to Soccer",
       "tag": "Ages 4–11",
@@ -36,27 +20,27 @@
         "Water, snacks, light refreshments and first aid at every session"
       ],
       "outcome": "Players built collaboration, time management, teamwork and interpersonal skills, along with their first touch.",
-      "image": "https://images.pexels.com/photos/11326786/pexels-photo-11326786.jpeg",
-      "imageAlt": "Young children in football kits on a dirt pitch, one with his foot on the ball"
+      "image": "https://images.pexels.com/photos/28260827/pexels-photo-28260827.jpeg",
+      "imageAlt": "A coach kneels on a turf field to encourage a young player in a green kit"
+    },
+    {
+      "number": "02",
+      "slug": "next-eleven-mentorship",
+      "title": "Next Eleven Mentorship",
+      "tag": "Ages 12–18",
+      "summary": "Every young player gets a mentor in their corner: a trained volunteer who checks in, listens and helps them plan the next move on and off the pitch.",
+      "details": [
+        "One-to-one matches with screened, trained mentors",
+        "Regular check-ins on school, goals and wellbeing",
+        "Career and post-secondary conversations with professionals",
+        "Team outings and mentor-mentee match days"
+      ],
+      "outcome": "Mentees learn to set goals, ask for help and lead by example, the habits of a good captain.",
+      "image": "https://images.pexels.com/photos/12887163/pexels-photo-12887163.jpeg",
+      "imageAlt": "A smiling teenager talks with an adult mentor outdoors"
     },
     {
       "number": "03",
-      "slug": "youth-skills-development-workshop",
-      "title": "Youth Skills Development Workshop",
-      "tag": "Youth",
-      "summary": "A hands-on day for 25 Nigerian Canadian youth and 10 newcomer youth: careers, STEM, networking and soft skills.",
-      "details": [
-        "Career path selection, skills anticipation and matching",
-        "A mini STEM workshop and an introduction to web design",
-        "Networking with professionals",
-        "Soft skills: time management, teamwork, collaboration and transparency"
-      ],
-      "outcome": "A keynote speaker talked about careers with social impact, getting into the labour market and how to anticipate and build the skills each sector needs.",
-      "image": "https://images.pexels.com/photos/11025059/pexels-photo-11025059.jpeg",
-      "imageAlt": "Two students in school uniforms working together on a laptop"
-    },
-    {
-      "number": "04",
       "slug": "kick-out-hunger",
       "title": "Kick Out Hunger",
       "tag": "Food security",
@@ -72,7 +56,119 @@
       "link": "/kick-out-hunger"
     },
     {
+      "number": "04",
+      "slug": "her-game",
+      "title": "Her Game",
+      "tag": "Women",
+      "summary": "Fitness, leadership and friendship for mothers, aunties and young women, built around the same team spirit our players enjoy.",
+      "details": [
+        "Women-only fitness and small-sided games",
+        "Leadership and confidence workshops",
+        "Money, career and small-business conversations",
+        "Childcare-friendly scheduling where possible"
+      ],
+      "outcome": "Women build strength, confidence and a circle of support that carries into home and work.",
+      "image": "https://images.pexels.com/photos/9519529/pexels-photo-9519529.jpeg",
+      "imageAlt": "Young women in soccer kits celebrate with a trophy"
+    },
+    {
       "number": "05",
+      "slug": "golden-boots-walk-and-talk",
+      "title": "Golden Boots Walk & Talk",
+      "tag": "Seniors",
+      "summary": "A gentle weekly walk and chat for elders, so nobody in our community grows old alone.",
+      "details": [
+        "Group walks at an easy pace, indoors in winter",
+        "Tea, conversation and friendship afterwards",
+        "Health and benefits information sessions",
+        "Seniors invited to cheer at match days"
+      ],
+      "outcome": "Elders stay active, connected and in touch with the young people of the community.",
+      "image": "https://images.pexels.com/photos/11823080/pexels-photo-11823080.jpeg",
+      "imageAlt": "Three women in warm jackets walk together along a park path"
+    },
+    {
+      "number": "06",
+      "slug": "naija-matchday-festival",
+      "title": "Naija Matchday Festival",
+      "tag": "Culture",
+      "summary": "Nigerian food, music and fashion around a community match: a celebration of who we are, open to all our neighbours.",
+      "details": [
+        "A friendly community match",
+        "Nigerian food, music and dance",
+        "Family activities and youth performances",
+        "Neighbours of every background welcome"
+      ],
+      "outcome": "Families celebrate their heritage with pride and share it with the wider community.",
+      "image": "https://images.pexels.com/photos/7220992/pexels-photo-7220992.jpeg",
+      "imageAlt": "Friends and family sharing a festive meal together"
+    },
+    {
+      "number": "07",
+      "slug": "training-ground-workshops",
+      "title": "Training Ground Workshops",
+      "tag": "Youth",
+      "summary": "A hands-on day for 25 Nigerian Canadian youth and 10 newcomer youth: careers, STEM, networking and soft skills.",
+      "details": [
+        "Career path selection, skills anticipation and matching",
+        "A mini STEM workshop and an introduction to web design",
+        "Networking with professionals",
+        "Soft skills: time management, teamwork, collaboration and transparency"
+      ],
+      "outcome": "A keynote speaker talked about careers with social impact, getting into the labour market and how to anticipate and build the skills each sector needs.",
+      "image": "https://images.pexels.com/photos/5940710/pexels-photo-5940710.jpeg",
+      "imageAlt": "A young man working on a laptop in a bright library"
+    },
+    {
+      "number": "08",
+      "slug": "parents-team-mentorship",
+      "title": "Parents and Team Mentorship",
+      "tag": "Families",
+      "summary": "Support for parents in low-income families and visible-minority parents, delivered by experienced facilitators and mentors.",
+      "details": [
+        "An interactive parent engagement session led by an experienced facilitator",
+        "Parent orientation and a take-away booklet",
+        "Mentorship training and ongoing communication between parents and mentors",
+        "Family events twice a year, with refreshments"
+      ],
+      "outcome": "Facilitators work through psychological, behavioural and emotional obstacles and refer parents to other services where needed. Parents told us their parenting knowledge and skills grew, and that they felt they belonged.",
+      "image": "https://images.pexels.com/photos/4241361/pexels-photo-4241361.jpeg",
+      "imageAlt": "A father crouches beside his young son and a soccer ball on a city court"
+    },
+    {
+      "number": "09",
+      "slug": "halftime-talks",
+      "title": "Halftime Talks",
+      "tag": "Mental health",
+      "summary": "A safe pause for young players and families to talk about stress, pressure, grief and big feelings, with people who know the community.",
+      "details": [
+        "Peer circles for youth, led by trained facilitators",
+        "Workshops for parents on youth mental health",
+        "Referrals to culturally safe counsellors and services",
+        "Quiet, private and judgement-free"
+      ],
+      "outcome": "Young people learn to name what they are carrying and where to turn, before it becomes a crisis.",
+      "image": "https://images.pexels.com/photos/5711163/pexels-photo-5711163.jpeg",
+      "imageAlt": "A small group sits in a circle of chairs in a gym, talking together"
+    },
+    {
+      "number": "10",
+      "slug": "two-generations-cup",
+      "title": "Two Generations Cup",
+      "tag": "Generations",
+      "summary": "Youth and elders on the same team: stories, skills and a friendly game that brings the generations together.",
+      "details": [
+        "Mixed-age teams of youth and seniors",
+        "Story circles about life, migration and home",
+        "Youth teach tech, elders teach life",
+        "A friendly cup match to finish the season"
+      ],
+      "outcome": "Young people gain respect and roots; elders gain energy and company.",
+      "image": "https://images.pexels.com/photos/7697206/pexels-photo-7697206.jpeg",
+      "imageAlt": "An older man and a young man in conversation in a bright room"
+    },
+    {
+      "number": "11",
       "slug": "community-champions",
       "title": "Community Champions",
       "tag": "Education",
@@ -84,8 +180,8 @@
         "Mentors from diverse backgrounds, with community partners, academic institutions and school boards"
       ],
       "outcome": "The goal is simple: break the cycle of poverty through education.",
-      "image": "https://images.pexels.com/photos/34787376/pexels-photo-34787376.jpeg",
-      "imageAlt": "A young graduate in cap and gown smiling at a ceremony"
+      "image": "https://images.pexels.com/photos/38789367/pexels-photo-38789367.jpeg",
+      "imageAlt": "A diverse group of young athletes standing arm in arm on a soccer field"
     }
   ],
   "camps": {

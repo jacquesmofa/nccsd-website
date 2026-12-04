@@ -3,8 +3,8 @@
     "kicker": "North York, Ontario",
     "title": "Play. Grow. Belong.",
     "text": "Nigerian Canadian Community & Sports Development brings youth, parents and newcomers together through sport, learning and food: on the pitch, in the classroom and around the table.",
-    "image": "https://images.pexels.com/photos/9263773/pexels-photo-9263773.jpeg",
-    "imageAlt": "Young players in training bibs dribbling a ball on an artificial pitch",
+    "image": "https://images.pexels.com/photos/35481330/pexels-photo-35481330.jpeg",
+    "imageAlt": "Teenagers playing soccer in a city park with apartment towers behind them",
     "primary": {
       "label": "Get involved",
       "to": "/get-involved"
@@ -32,7 +32,7 @@
       },
       {
         "value": "35",
-        "label": "young people at the Youth Skills Development Workshop (25 Nigerian Canadian, 10 newcomer youth)"
+        "label": "young people at the Training Ground Workshops (25 Nigerian Canadian, 10 newcomer youth)"
       },
       {
         "value": "50+",
@@ -65,8 +65,9 @@
   },
   "programs": {
     "kicker": "Programs",
-    "heading": "Five ways we show up",
-    "link": "See every program"
+    "heading": "Eleven ways we show up",
+    "link": "See every program",
+    "show": 6
   },
   "food": {
     "kicker": "Kick Out Hunger",

@@ -64,6 +64,7 @@ export const FIELD_HINTS = {
   summary: { label: 'Short summary', type: 'text' },
   outcome: { label: 'Result / outcome', type: 'text' },
   details: { label: 'What it includes' },
+  show: { label: 'How many to show on the home page' },
   videos: { label: 'Videos', description: 'Short clips uploaded to Cloudinary. They load only when a visitor presses play.' },
   video: { label: 'Video address (Cloudinary .mp4)', type: 'string', description: 'Paste the full https://res.cloudinary.com/.../video/upload/... .mp4 address.' },
   cover: { label: 'Cover picture taken at (seconds into the clip)' },

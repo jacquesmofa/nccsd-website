@@ -4,8 +4,8 @@
     "short": "NCCSD",
     "url": "https://nigeriancanadiancommunitysportdevelopment.com",
     "description": "NCCSD uses sport, mentorship, youth workshops and food support to help Nigerian Canadian and newcomer families in North York play, grow and belong.",
-    "image": "https://images.pexels.com/photos/9263773/pexels-photo-9263773.jpeg",
-    "imageAlt": "Young players dribbling a ball on a pitch",
+    "image": "https://images.pexels.com/photos/35481330/pexels-photo-35481330.jpeg",
+    "imageAlt": "Teenagers playing soccer in a city park",
     "locale": "en_CA"
   },
   "pages": [
@@ -18,15 +18,15 @@
       "path": "/about",
       "title": "About NCCSD | Community Through Sport",
       "description": "Who we are: a North York not-for-profit promoting sport and community engagement among Nigerian Canadians, led by Executive Director Julius Fagbemi.",
-      "image": "https://images.pexels.com/photos/29622493/pexels-photo-29622493.jpeg",
-      "imageAlt": "Young footballers holding a ball"
+      "image": "https://images.pexels.com/photos/6077804/pexels-photo-6077804.jpeg",
+      "imageAlt": "A youth team talk inside an indoor soccer dome"
     },
     {
       "path": "/programs",
       "title": "Programs | Soccer, Mentorship, Youth Skills | NCCSD",
-      "description": "Fundamental Skills to Soccer, Parents and Team Mentorship, Youth Skills Development, Kick Out Hunger and Community Champions: how NCCSD supports families.",
-      "image": "https://images.pexels.com/photos/26283685/pexels-photo-26283685.jpeg",
-      "imageAlt": "Children playing football"
+      "description": "Eleven NCCSD programmes in North York: soccer skills, Next Eleven Mentorship, Kick Out Hunger, Her Game, Golden Boots seniors, Naija Matchday Festival and more.",
+      "image": "https://images.pexels.com/photos/6077801/pexels-photo-6077801.jpeg",
+      "imageAlt": "A coach and young players inside an indoor soccer dome"
     },
     {
       "path": "/kick-out-hunger",
@@ -39,8 +39,8 @@
       "path": "/get-involved",
       "title": "Get Involved | Coach, Mentor, Volunteer | NCCSD",
       "description": "Coach youth soccer, mentor a young person or parent, volunteer at Kick Out Hunger, give, or partner with NCCSD in North York.",
-      "image": "https://images.pexels.com/photos/35119582/pexels-photo-35119582.jpeg",
-      "imageAlt": "A youth football team"
+      "image": "https://images.pexels.com/photos/9501979/pexels-photo-9501979.jpeg",
+      "imageAlt": "A girls' soccer team resting on the field"
     },
     {
       "path": "/gallery",

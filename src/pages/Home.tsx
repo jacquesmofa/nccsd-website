@@ -112,7 +112,7 @@ function Programs() {
           <Link to="/programs" className="btn-ghost text-white">{p.link} <i className="ri-arrow-right-line" aria-hidden="true" /></Link>
         </div>
         <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {programs.items.map((it, i) => (
+          {programs.items.slice(0, p.show ?? programs.items.length).map((it, i) => (
             <li key={it.slug} data-reveal data-reveal-delay={String((i % 3) + 1)} className={i === 0 ? 'lg:row-span-2' : ''}>
               <Link to={it.link || `/programs#${it.slug}`} className="zoom group relative flex h-full min-h-[300px] flex-col justify-end overflow-hidden bg-pitch-deep">
                 <Img src={it.image} alt={it.imageAlt} width={800} sizes="(min-width: 1024px) 33vw, 100vw" className="absolute inset-0 h-full w-full object-cover opacity-70" />

@@ -697,7 +697,7 @@ collections:
                   - name: "label"
                     label: "Label"
                     required: false
-                    widget: "text"
+                    widget: "string"
           - name: "gameplan"
             label: "Gameplan"
             required: false
@@ -746,6 +746,10 @@ collections:
                 label: "Link"
                 required: false
                 widget: "string"
+              - name: "show"
+                label: "How many to show on the home page"
+                required: false
+                widget: "number"
           - name: "food"
             label: "Food"
             required: false
