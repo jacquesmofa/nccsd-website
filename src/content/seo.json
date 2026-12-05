@@ -4,8 +4,8 @@
     "short": "NCCSD",
     "url": "https://nigeriancanadiancommunitysportdevelopment.com",
     "description": "NCCSD uses sport, mentorship, youth workshops and food support to help Nigerian Canadian and newcomer families in North York play, grow and belong.",
-    "image": "https://images.pexels.com/photos/35481330/pexels-photo-35481330.jpeg",
-    "imageAlt": "Teenagers playing soccer in a city park",
+    "image": "https://images.pexels.com/photos/8034664/pexels-photo-8034664.jpeg",
+    "imageAlt": "Young Black soccer players on the field",
     "locale": "en_CA"
   },
   "pages": [
@@ -18,15 +18,15 @@
       "path": "/about",
       "title": "About NCCSD | Community Through Sport",
       "description": "Who we are: a North York not-for-profit promoting sport and community engagement among Nigerian Canadians, led by Executive Director Julius Fagbemi.",
-      "image": "https://images.pexels.com/photos/6077804/pexels-photo-6077804.jpeg",
-      "imageAlt": "A youth team talk inside an indoor soccer dome"
+      "image": "https://images.pexels.com/photos/8033807/pexels-photo-8033807.jpeg",
+      "imageAlt": "Young Black soccer players on the field"
     },
     {
       "path": "/programs",
       "title": "Programs | Soccer, Mentorship, Youth Skills | NCCSD",
       "description": "Eleven NCCSD programmes in North York: soccer skills, Next Eleven Mentorship, Kick Out Hunger, Her Game, Golden Boots seniors, Naija Matchday Festival and more.",
-      "image": "https://images.pexels.com/photos/6077801/pexels-photo-6077801.jpeg",
-      "imageAlt": "A coach and young players inside an indoor soccer dome"
+      "image": "https://images.pexels.com/photos/12887269/pexels-photo-12887269.jpeg",
+      "imageAlt": "Young Black soccer players on the field"
     },
     {
       "path": "/kick-out-hunger",
@@ -39,8 +39,8 @@
       "path": "/get-involved",
       "title": "Get Involved | Coach, Mentor, Volunteer | NCCSD",
       "description": "Coach youth soccer, mentor a young person or parent, volunteer at Kick Out Hunger, give, or partner with NCCSD in North York.",
-      "image": "https://images.pexels.com/photos/9501979/pexels-photo-9501979.jpeg",
-      "imageAlt": "A girls' soccer team resting on the field"
+      "image": "https://images.pexels.com/photos/8034643/pexels-photo-8034643.jpeg",
+      "imageAlt": "Young Black soccer players on the field"
     },
     {
       "path": "/gallery",
