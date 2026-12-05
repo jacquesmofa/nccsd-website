@@ -175,7 +175,7 @@ function GalleryStrip() {
           </Link>
         ))}
       </div>
-      <p className="wrap mt-3 text-xs text-smoke">{gallery.note}</p>
+      {gallery.note && <p className="wrap mt-3 text-xs text-smoke">{gallery.note}</p>}
     </section>
   );
 }

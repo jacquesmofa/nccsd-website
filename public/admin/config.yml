@@ -24,7 +24,7 @@ collections:
           - name: "note"
             label: "Small note"
             required: false
-            widget: "text"
+            widget: "string"
           - name: "albums"
             label: "Albums"
             required: false

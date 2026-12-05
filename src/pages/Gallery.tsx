@@ -34,7 +34,7 @@ function Album({ slug }: { slug: string }) {
               </li>
             ))}
           </ul>
-          <p className="mt-6 text-xs text-smoke">{gallery.note}</p>
+          {gallery.note && <p className="mt-6 text-xs text-smoke">{gallery.note}</p>}
         </div>
       </section>
       {open !== null && <Lightbox photos={album.photos} index={open} onClose={() => setOpen(null)} className="bg-ink/95" buttonClass="bg-white/10 text-white hover:bg-pitch" />}
@@ -66,7 +66,7 @@ export default function Gallery() {
             </Link>
           ))}
         </div>
-        <p className="wrap mt-6 text-xs text-smoke">{gallery.note}</p>
+        {gallery.note && <p className="wrap mt-6 text-xs text-smoke">{gallery.note}</p>}
       </section>
     </>
   );

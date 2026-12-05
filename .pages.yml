@@ -21,7 +21,7 @@ content:
     fields:
       - name: "note"
         label: "Small note"
-        type: "text"
+        type: "string"
       - name: "albums"
         label: "Albums"
         type: "object"
