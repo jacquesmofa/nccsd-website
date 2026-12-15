@@ -48,39 +48,11 @@
       }
     ]
   },
-  "reel": {
-    "kicker": "Distribution day",
-    "heading": "Inside the hall",
-    "text": "Families wait out the snow, the doors open and carts fill up at the tables. Clips from a Kick Out Hunger distribution day.",
-    "playLabel": "Play video",
-    "videos": [
-      {
-        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428773/WhatsApp_Video_2026-11-08_at_18.15.22_j6n1bh.mp4",
-        "title": "Lining up in the snow",
-        "cover": 25
-      },
-      {
-        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428945/WhatsApp_Video_2026-11-08_at_18.15.02_kagnbg.mp4",
-        "title": "Doors open",
-        "cover": 25
-      },
-      {
-        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428814/WhatsApp_Video_2026-11-08_at_18.15.21_1_q2yis2.mp4",
-        "title": "At the tables",
-        "cover": 25
-      },
-      {
-        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428760/WhatsApp_Video_2026-11-08_at_18.15.21_wqhosn.mp4",
-        "title": "Carts and crates",
-        "cover": 25
-      }
-    ]
-  },
   "why": {
     "heading": "Why a different model?",
     "text": "Kick Out Hunger was built to improve food access faster and more flexibly than traditional food banks, so families get what they need when they need it. More than 50 clients have been served so far.",
     "link": {
-      "label": "See every photo and video",
+      "label": "See every photo",
       "to": "/gallery/kick-out-hunger"
     }
   },

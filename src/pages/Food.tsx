@@ -47,22 +47,6 @@ export default function Food() {
           </ol>
         </div>
       </section>
-      {f.reel?.videos?.length > 0 && (
-        <section className="bg-ink py-24 text-white">
-          <div className="wrap">
-            <div className="grid gap-6 lg:grid-cols-12 lg:items-end" data-reveal>
-              <div className="lg:col-span-7">
-                <Kicker light>{f.reel.kicker}</Kicker>
-                <h2 className="mt-5 text-[clamp(2.8rem,6vw,5rem)] text-white">{f.reel.heading}</h2>
-              </div>
-              <p className="text-lg text-white/75 lg:col-span-5">{f.reel.text}</p>
-            </div>
-            <div className="mt-12">
-              <VideoReel videos={f.reel.videos} playLabel={f.reel.playLabel} light />
-            </div>
-          </div>
-        </section>
-      )}
       <section className="bg-chalk py-24">
         <div className="wrap grid gap-12 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5" data-reveal>
