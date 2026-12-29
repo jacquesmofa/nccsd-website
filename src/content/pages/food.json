@@ -3,7 +3,7 @@
     "kicker": "Kick Out Hunger",
     "title": "Nobody plays hungry.",
     "text": "Our food programme gets cooked meals and groceries to vulnerable and low-income neighbours quickly, flexibly and with dignity.",
-    "image": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428665/WhatsApp_Image_2026-11-08_at_18.29.00_3_eombo2.jpg",
+    "image": "/media/photos/whatsapp-image-2026-11-08-at-18-29-00-3-eombo2.webp",
     "imageAlt": "Families moving between the grocery tables with shopping carts on distribution day"
   },
   "offer": {
@@ -79,15 +79,15 @@
   },
   "gallery": [
     {
-      "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428665/WhatsApp_Image_2026-11-08_at_18.29.01_3_xmm7kc.jpg",
+      "src": "/media/photos/whatsapp-image-2026-11-08-at-18-29-01-3-xmm7kc.webp",
       "alt": "Crates of packaged salad greens beside a bin of fresh produce"
     },
     {
-      "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428664/WhatsApp_Image_2026-11-08_at_18.29.01_2_pc54b7.jpg",
+      "src": "/media/photos/whatsapp-image-2026-11-08-at-18-29-01-2-pc54b7.webp",
       "alt": "Boxes of baked goods and crates of snack packs"
     },
     {
-      "src": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428669/WhatsApp_Image_2026-11-08_at_18.29.01_7_fq42td.jpg",
+      "src": "/media/photos/whatsapp-image-2026-11-08-at-18-29-01-7-fq42td.webp",
       "alt": "A bulk bin of red onions"
     }
   ]

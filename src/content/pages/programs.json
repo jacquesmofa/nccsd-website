@@ -3,7 +3,7 @@
     "kicker": "Programs",
     "title": "Training sessions for life.",
     "text": "Eleven programmes, one team: sport, mentorship, food, wellness and culture for every age.",
-    "image": "https://images.pexels.com/photos/12887269/pexels-photo-12887269.jpeg",
+    "image": "/media/photos/stock-12887269.webp",
     "imageAlt": "Young Black soccer players on the field"
   },
   "items": [
@@ -20,7 +20,7 @@
         "Water, snacks, light refreshments and first aid at every session"
       ],
       "outcome": "Players built collaboration, time management, teamwork and interpersonal skills, along with their first touch.",
-      "image": "https://images.pexels.com/photos/8033814/pexels-photo-8033814.jpeg",
+      "image": "/media/photos/stock-8033814.webp",
       "imageAlt": "Young Black soccer players on the field"
     },
     {
@@ -36,7 +36,7 @@
         "Team outings and mentor-mentee match days"
       ],
       "outcome": "Mentees learn to set goals, ask for help and lead by example, the habits of a good captain.",
-      "image": "https://images.pexels.com/photos/12887163/pexels-photo-12887163.jpeg",
+      "image": "/media/photos/stock-12887163.webp",
       "imageAlt": "A smiling teenager talks with an adult mentor outdoors"
     },
     {
@@ -51,7 +51,7 @@
         "Faster and more flexible than waiting for a food bank appointment"
       ],
       "outcome": "Families get food quickly, choose what suits their table, and leave with their dignity intact.",
-      "image": "https://res.cloudinary.com/hxhakwbe/image/upload/v1794428666/WhatsApp_Image_2026-11-08_at_18.29.01_1_rjlkwb.jpg",
+      "image": "/media/photos/whatsapp-image-2026-11-08-at-18-29-01-1-rjlkwb.webp",
       "imageAlt": "A bin of cauliflower, celery and other fresh vegetables",
       "link": "/kick-out-hunger"
     },
@@ -68,7 +68,7 @@
         "Childcare-friendly scheduling where possible"
       ],
       "outcome": "Women build strength, confidence and a circle of support that carries into home and work.",
-      "image": "https://images.pexels.com/photos/3886157/pexels-photo-3886157.jpeg",
+      "image": "/media/photos/stock-3886157.webp",
       "imageAlt": "Young Black soccer players on the field"
     },
     {
@@ -84,7 +84,7 @@
         "Seniors invited to cheer at match days"
       ],
       "outcome": "Elders stay active, connected and in touch with the young people of the community.",
-      "image": "https://images.pexels.com/photos/11598903/pexels-photo-11598903.jpeg",
+      "image": "/media/photos/stock-11598903.webp",
       "imageAlt": "A group of Black women smiling together"
     },
     {
@@ -100,7 +100,7 @@
         "Neighbours of every background welcome"
       ],
       "outcome": "Families celebrate their heritage with pride and share it with the wider community.",
-      "image": "https://images.pexels.com/photos/12788471/pexels-photo-12788471.jpeg",
+      "image": "/media/photos/stock-12788471.webp",
       "imageAlt": "A Black family sharing a meal together"
     },
     {
@@ -116,7 +116,7 @@
         "Soft skills: time management, teamwork, collaboration and transparency"
       ],
       "outcome": "A keynote speaker talked about careers with social impact, getting into the labour market and how to anticipate and build the skills each sector needs.",
-      "image": "https://images.pexels.com/photos/5940710/pexels-photo-5940710.jpeg",
+      "image": "/media/photos/stock-5940710.webp",
       "imageAlt": "A young man working on a laptop in a bright library"
     },
     {
@@ -132,7 +132,7 @@
         "Family events twice a year, with refreshments"
       ],
       "outcome": "Facilitators work through psychological, behavioural and emotional obstacles and refer parents to other services where needed. Parents told us their parenting knowledge and skills grew, and that they felt they belonged.",
-      "image": "https://images.pexels.com/photos/4241361/pexels-photo-4241361.jpeg",
+      "image": "/media/photos/stock-4241361.webp",
       "imageAlt": "A father crouches beside his young son and a soccer ball on a city court"
     },
     {
@@ -148,7 +148,7 @@
         "Quiet, private and judgement-free"
       ],
       "outcome": "Young people learn to name what they are carrying and where to turn, before it becomes a crisis.",
-      "image": "https://images.pexels.com/photos/7579318/pexels-photo-7579318.jpeg",
+      "image": "/media/photos/stock-7579318.webp",
       "imageAlt": "Black community members sharing in a support circle"
     },
     {
@@ -164,7 +164,7 @@
         "A friendly cup match to finish the season"
       ],
       "outcome": "Young people gain respect and roots; elders gain energy and company.",
-      "image": "https://images.pexels.com/photos/7697206/pexels-photo-7697206.jpeg",
+      "image": "/media/photos/stock-7697206.webp",
       "imageAlt": "An older man and a young man in conversation in a bright room"
     },
     {
@@ -180,7 +180,7 @@
         "Mentors from diverse backgrounds, with community partners, academic institutions and school boards"
       ],
       "outcome": "The goal is simple: break the cycle of poverty through education.",
-      "image": "https://images.pexels.com/photos/29673867/pexels-photo-29673867.jpeg",
+      "image": "/media/photos/stock-29673867.webp",
       "imageAlt": "Young Black soccer players on the field"
     }
   ],
